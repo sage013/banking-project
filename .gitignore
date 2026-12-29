@@ -1,0 +1,28 @@
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+.aws/
+.snowflake/
+
+# Python
+__pycache__/
+*.py[cod]
+bankingenv/
+.venv/
+
+# Airflow
+logs/
+plugins/__pycache__/
+
+# dbt
+banking_dbt/target/
+banking_dbt/dbt_packages/
+
+
+bankingenv/
+docker/postgres/data/
+airflow exec

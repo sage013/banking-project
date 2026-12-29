@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: gold_customer_account_summary
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+
